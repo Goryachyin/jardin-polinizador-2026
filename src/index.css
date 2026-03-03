@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+    --polli-forest: #1f5d3a;
+    --polli-leaf: #3f8f5a;
+    --polli-teal: #1e4e63;
+    --polli-cream: #f5f3ed;
+    --polli-stone: #5f6b66;
+    --polli-charcoal: #1e2522;
+    --polli-amber: #d9a441;
+    --polli-lavender: #8c7aae;
+}
+
+@theme {
+    --color-polli-forest: var(--polli-forest);
+    --color-polli-leaf: var(--polli-leaf);
+    --color-polli-teal: var(--polli-teal);
+    --color-polli-cream: var(--polli-cream);
+    --color-polli-stone: var(--polli-stone);
+    --color-polli-charcoal: var(--polli-charcoal);
+    --color-polli-amber: var(--polli-amber);
+    --color-polli-lavender: var(--polli-lavender);
+    --font-sans: "Montserrat", "Segoe UI", sans-serif;
+    --font-display: "Montserrat", "Segoe UI", sans-serif;
+    --font-doc: "Lora", "Georgia", serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: "Montserrat", "Segoe UI", sans-serif;
+    background: var(--color-polli-cream);
+    color: var(--color-polli-charcoal);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+    font-family: "Montserrat", "Segoe UI", sans-serif;
+}
+
+.font-doc {
+    font-family: "Lora", "Georgia", serif;
+}
+
+.mesh-bg {
+    background-image:
+        radial-gradient(circle at 20% 20%, rgba(31, 93, 58, 0.14), transparent 35%),
+        radial-gradient(circle at 80% 0%, rgba(30, 78, 99, 0.18), transparent 30%),
+        radial-gradient(circle at 50% 80%, rgba(217, 164, 65, 0.16), transparent 40%),
+        linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.75));
+    background-size: 120% 120%, 120% 120%, 140% 140%, 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.glass-panel {
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.16);
+    backdrop-filter: blur(18px);
+}
+
+.floating {
+    animation: float-slow 12s ease-in-out infinite;
+}
+
+@keyframes float-slow {
+    0% { transform: translate3d(0, 0, 0); }
+    50% { transform: translate3d(6px, -10px, 0); }
+    100% { transform: translate3d(0, 0, 0); }
+}
